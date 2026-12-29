@@ -1,4 +1,11 @@
 Name,Year,Genres
+Harry Potter,2026-Present,Fantasy; Supernatural
+The Altruists,2026,Crime; Drama
+Cunk on Cinema,2026,Comedy; History
+VisionQuest,2026-Present,Action; Science-Fiction
+Carrie,2026,Drama; Horror; Supernatural
+East of Eden,2026,Drama; Romance
+Lanterns,2026-Present,Action; Adventure; Science-Fiction
 Spider-Noir,2026-Present,Drama; Action; Science-Fiction
 Stranger Things: Tales from '85,2026-Present,Animation; Sci-Fi & Fantasy; Mystery; Action & Adventure
 Star Wars: Maul - Shadow Lord,2026-Present,Science-Fiction
@@ -8,6 +15,7 @@ The Copenhagen Test,2025-Present,Espionage; Science-Fiction; Thriller
 The End of an Era,2025,Documentary
 Sean Combs: The Reckoning,2025,Documentary; Crime
 Pluribus,2025-Present,Drama; Science-Fiction; Thriller
+IT: Welcome to Derry,2025-Present,Drama; Mystery
 Murdaugh: Death In The Family,2025-Present,Crime; Mini-Series; Thriller
 Splinter Cell: Deathwatch,2025-Present,Action & Adventure; Animation
 Chad Powers,2025-Present,Comedy; Sports
@@ -19,6 +27,7 @@ Long Story Short,2025-Present,Animation; Comedy
 Butterfly (2025),2025-Present,Action; Mini-Series; Thriller
 Alien: Earth,2025-Present,Drama; Horror; Science Fiction
 UNTAMED,2025-Present,Drama; Mystery; Thriller
+Dexter: Resurrection,2025-Present,Crime; Drama; Mystery
 Ironheart,2025,Action; Adventure; Drama; Fantasy; Science Fiction
 Pee-wee as Himself,2025,Documentary
 Adolescence,2025,Crime; Drama; Mini-Series; Thriller
@@ -26,6 +35,7 @@ SNL50: Beyond Saturday Night,2025,Documentary; Mini-Series
 The Pitt,2025-Present,Drama; Medical
 The Sticky,2024,Comedy; Crime; Drama
 Star Wars: Skeleton Crew,2024-Present,Adventure; Science Fiction
+Dune: Prophecy,2024-Present,Drama; Science-Fiction
 St. Denis Medical,2024-Present,Comedy; Medical
 Hysteria! (2024),2024,Drama; Thriller
 Nobody Wants This,2024-Present,Comedy
@@ -33,6 +43,7 @@ The Penguin,2024,Action; Crime; Mini-Series; Thriller
 Agatha All Along,2024,Action; Adventure; Comedy; Fantasy; Mini-Series; Science Fiction
 Fight Night: The Million Dollar Heist,2024,Crime; Drama; Mini-Series
 The Acolyte,2024,Action; Adventure; Drama; Fantasy; Mystery; Science Fiction; Thriller
+Ren Faire,2024,Documentary; Sci-Fi & Fantasy
 Doctor Who (2023),2024-Present,Action; Fantasy; Science Fiction
 Fallout,2024-Present,Action; Drama; Science Fiction; War
 A Gentleman in Moscow,2024,Drama; Fantasy; History; Mini-Series; Suspense
@@ -55,6 +66,7 @@ Cyberpunk: Edgerunners,2022,Action; Adventure; Animation; Anime; Crime; Science 
 Frozen Planet II,2022,Documentary; Mini-Series
 The Lord of the Rings: The Rings of Power,2022-Present,Action; Adventure; Drama; Fantasy; Mystery
 She-Hulk: Attorney at Law,2022,Action; Adventure; Comedy; Drama; Science Fiction
+The Rehearsal,2022-Present,Comedy
 The Bear,2022-Present,Comedy; Drama; Food
 Ms. Marvel,2022,Action; Adventure; Comedy; Fantasy; Science Fiction
 Obi-Wan Kenobi,2022,Action; Adventure; Fantasy; Mini-Series; Science Fiction
@@ -83,10 +95,12 @@ Attenborough's Life in Colour,2021,Documentary; Mini-Series
 WandaVision,2021,Action; Adventure; Comedy; Drama; Fantasy; Mini-Series; Science Fiction
 A Perfect Planet,2021,Documentary; Mini-Series
 The Queen's Gambit,2020,Drama; History; Mini-Series
+How To with John Wilson,2020-2023,Comedy
 Raised by Wolves (2020),2020-2022,Drama; Fantasy; Science Fiction; Thriller
 Space Force,2020-2022,Comedy
 Jeffrey Epstein: Filthy Rich,2020,Crime; Documentary
 The Last Dance,2020,Drama; Sports
+Smiling Friends,2020-2026,Comedy
 Tiger King,2020-2021,Crime; Documentary
 Devs,2020,Drama; Science-Fiction; Mystery
 The Witcher,2019-Present,Action; Drama; Fantasy
@@ -98,6 +112,7 @@ Dead to Me,2019-2022,Comedy; Drama; Mystery
 I Think You Should Leave with Tim Robinson,2019-Present,Comedy
 Our Planet (2019),2019-2023,Documentary
 The Twilight Zone (2019),2019-2020,Drama; Fantasy; Horror; Mystery; Science Fiction; Suspense; Thriller
+What We Do in the Shadows,2019-2024,Comedy; Horror; Supernatural
 The Umbrella Academy,2019-2024,Action; Adventure; Comedy; Drama; Fantasy; Science Fiction; Suspense
 Dirty John,2018-2020,Crime; Drama; Thriller
 Narcos: Mexico,2018-2021,Action; Adventure; Crime; Drama
@@ -109,7 +124,9 @@ Explained,2018-2021,Documentary
 Cobra Kai,2018-2025,Action; Comedy; Drama; Martial Arts; Sport
 Queer Eye,2018-Present,Comedy; Reality
 Altered Carbon,2018-2020,Action; Drama; Science Fiction; Thriller
+Waco,2018,Crime; Drama; History
 Dark,2017-2020,Crime; Mystery; Science Fiction; Thriller
+Marvel's The Punisher,2017-2019,Drama; Action; Crime
 Blue Planet II,2017,Documentary; Mini-Series
 MINDHUNTER,2017-2019,Crime; Drama; Thriller
 Manhunt (2017),2017-2020,Crime; Drama; Thriller
@@ -138,6 +155,7 @@ The Hunt,2015,Nature
 Narcos,2015-2017,Action; Crime; Drama; Thriller
 Show Me a Hero,2015,Crime; Drama; History; Mini-Series
 Mr. Robot,2015-2019,Crime; Drama; Thriller
+Masters of Flip,2015-2019,Reality-TV
 Better Call Saul,2015-2022,Crime; Drama
 The Man in the High Castle,2015-2019,Drama; Science Fiction; Thriller
 BoJack Horseman,2014-2020,Animation; Comedy; Drama
@@ -154,10 +172,13 @@ Nathan for You,2013-2017,Comedy; Documentary
 House of Cards (US),2013-2018,Crime; Drama
 Utopia,2013-2014,Drama; Mystery; Science Fiction; Thriller
 Africa (2013),2013,Documentary
+Toast of London,2012-2015,Comedy
+Key & Peele,2012-2015,Comedy
 Black Mirror,2011-Present,Drama; Science Fiction; Thriller
 Frozen Planet,2011,Documentary
 Brain Games,2011-2020,Documentary; Comedy; Reality
 The Slap,2011,Drama
+Person of Interest,2011-2016,Action; Crime; Science-Fiction
 Game of Thrones,2011-2019,Action; Adventure; Drama; Fantasy
 Portlandia,2011-2018,Comedy
 Bob's Burgers,2011-Present,Animation; Comedy
@@ -205,13 +226,15 @@ The Sopranos,1999-2007,Crime; Drama; Family
 South Park,1997-Present,Animation; Comedy
 King of the Hill,1997-Present,Animation; Comedy; Drama
 Friends,1994-2004,Comedy
+Baseball,1994,Sports
 The X-Files,1993-2018,Crime; Drama; Fantasy; Horror; Mystery; Science Fiction; Suspense; Thriller
 Twin Peaks,1990-2017,Crime; Drama; Fantasy; Horror; Mystery; Romance; Thriller
 Mr. Bean,1990-1995,Comedy; Family
 The Simpsons,1989-Present,Animation; Comedy
 Seinfeld,1989-1998,Comedy
 Unsolved Mysteries,1988-Present,Crime; Documentary; Drama; Mystery; Reality; Thriller
-Anne of Green Gables,1985,Drama; Family
+Miami Vice,1984-1989,Action; Crime; Drama
 The Muppet Show,1976-Present,Comedy; Children
 Saturday Night Live,1975-Present,Comedy
+Columbo,1968-2003,Crime; Drama; Mystery
 The Prisoner,1967-1968,Drama; Mystery; Science Fiction; Thriller
