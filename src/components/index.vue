@@ -25,12 +25,6 @@ const openLog = () => {
   Log.value.openModal();
 };
 const Cat = ref(null);
-// const openMovies = () => {
-//   Cat.value.Movies();
-// };
-// const openShows = () => {
-//   Cat.value.TV();
-// };
 import SignUp from './SignUp.vue'
 const Sign = ref(null);
 const openSignUp = (txt) => {
@@ -105,6 +99,7 @@ const openShows = async () => {
       <PlansIcon />
     </template>
     <template #heading>Plans</template>
+    <!-- <h4 style="color:white;">FartFlix<span style="color:#69CCC9;">+</span> 7 Day Free Trial</h4>1,800+ movies & 15,000+ episodes of TV: <br>$<span style="color:#69CCC9;">0</span>/month<sup>2</sup></br> -->
     <h4 style="color:white;">FartFlix<span style="color:#69CCC9;">+</span> Monthly</h4>1,800+ movies & 15,000+ episodes of TV + 1 monthly request: <br>$<span style="color:#69CCC9;">6</span>/month<sup>1</sup></br>
     <h4 style="color:white;">FartFlix<span style="color:#69CCC9;">+</span> Annual</h4>1,800+ movies & 15,000+ episodes of TV + 1 monthly request: <br>$<span style="color:#69CCC9;">55</span>/year<sup>1</sup>
   </WelcomeItem>
@@ -130,11 +125,6 @@ const openShows = async () => {
     </template>
     <template #heading>Already a FartFlix<span style="color:#69CCC9;">+</span> Member?</template>
     <a href="#" @click.prevent="openLogins" style="color: #69CCC9;">Login</a>
-    <!-- <a href="https://watch.fartflix.com" target="_blank" rel="noopener">Start streaming</a><span> | </span>
-    <a href="https://request.fartflix.com" target="_blank" rel="noopener">Requests</a><span> | </span>
-    <a href="#" @click.prevent="openClient" style="color: #69CCC9;">Clients</a><span> | </span>
-    <a href="#" @click.prevent="openLogins" style="color: #69CCC9;">Included services</a><span> | </span>
-    <a href="https://status.fartflix.com" target="_blank" rel="noopener">Server status</a> -->
   </WelcomeItem>
   <Terms>
     <template #txt>

@@ -38,8 +38,6 @@ const openClient = () => {
             <label for="account" :class="{active:plan==='account'}" style="margin-right: 8px;">FartFlix+</label>
             <RadioButton v-model="plan" inputId="clients" name="plan" value="clients" style="display: none;" @change="cost=6"/>
             <label for="clients" :class="{active:plan==='clients'}">Included Services</label>
-            <!-- <RadioButton v-model="plan" inputId="desktop" name="plan" value="desktop" style="display: none;" @change="cost=55"/>
-            <label for="desktop" :class="{active:plan==='desktop'}" style="margin-left: 8px;">Desktop</label> -->
           </div>
           <br>
           <div id="accountClients" v-if="plan==='account'">
@@ -58,15 +56,7 @@ const openClient = () => {
             <div class="label-container">
               <RadioButton v-model="plan" inputId="account" name="plan" value="account" style="display: none;"/>
               <label for="account" :class="{active:plan==='account'}" style="margin-right: 0px;"@click="openClientLink('https://status.fartflix.com')">Server status</label>
-            </div><!--<br>
-            <div class="label-container">
-              <RadioButton v-model="plan" inputId="account" name="plan" value="account" style="display: none;"/>
-              <label for="account" :class="{active:plan==='account'}" style="margin-right: 0px;"@click="openClientLink('https://encrypt.fartflix.com/')">File Encryption</label>
-            </div><br>
-            <div class="label-container">
-              <RadioButton v-model="plan" inputId="account" name="plan" value="account" style="display: none;"/>
-              <label for="account" :class="{active:plan==='account'}" style="margin-right: 0px;"@click="openClientLink('https://matchering.fartflix.com/')">Audio Mastering</label>
-            </div> -->
+            </div>
           </div>
           <div id="clientsClients" v-if="plan==='clients'">
             <div class="label-container">
@@ -145,8 +135,8 @@ input:active, button:active{
   gap: 4px;
 }
 input[type="checkbox"]:checked {
-  background-color: #69ccc9 !important; /* Desired background color */
-  border: none !important; /* Disable the border */
+  background-color: #69ccc9 !important;
+  border: none !important;
 }
 .label-container label {
   flex: 1 1 fit-content;
@@ -185,8 +175,8 @@ label.active:active{
   margin-top: 0;
 }
 input[type="checkbox"]:checked {
-  background-color: #69ccc9 !important; /* Change this to your desired color */
-  border-color: #69ccc9 !important; /* Optional: Change the border color */
+  background-color: #69ccc9 !important;
+  border-color: #69ccc9 !important;
 }
 .spring-spinner, .spring-spinner * {
       box-sizing: border-box;

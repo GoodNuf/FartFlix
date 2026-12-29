@@ -32,6 +32,8 @@ const Pop = ref(null);
             <label for="android" :class="{active:plan==='android'}" style="margin-right: 8px;">Android</label>
             <RadioButton v-model="plan" inputId="ios" name="plan" value="ios" style="display: none;" @change="cost=6"/>
             <label for="ios" :class="{active:plan==='ios'}">iOS</label>
+            <RadioButton v-model="plan" inputId="tvos" name="plan" value="tvos" style="display: none;" @change="cost=55"/>
+            <label for="tvos" :class="{active:plan==='tvos'}" style="margin-left: 8px;">tvOS</label>
             <RadioButton v-model="plan" inputId="desktop" name="plan" value="desktop" style="display: none;" @change="cost=55"/>
             <label for="desktop" :class="{active:plan==='desktop'}" style="margin-left: 8px;">Desktop</label>
           </div>
@@ -84,6 +86,16 @@ const Pop = ref(null);
             <div class="label-container">
               <RadioButton v-model="plan" inputId="android" name="plan" value="android" style="display: none;"/>
               <label for="android" :class="{active:plan==='desktop'}" style="margin-right: 8px;"@click="openClientLink('https://watch.fartflix.com')">Jellyfin Web</label>
+            </div>
+          </div>
+          <div id="tvosClients" v-if="plan==='tvos'">
+            <div class="label-container">
+              <RadioButton v-model="plan" inputId="tvos" name="plan" value="tvos" style="display: none;"/>
+              <label for="tvos" :class="{active:plan==='tvos'}" style="margin-right: 8px;"@click="openClientLink('https://apps.apple.com/ca/app/infuse/id1136220934?platform=tv')">Infuse</label>
+            </div><br>
+            <div class="label-container">
+              <RadioButton v-model="plan" inputId="tvos" name="plan" value="tvos" style="display: none;"/>
+              <label for="tvos" :class="{active:plan==='tvos'}" style="margin-right: 8px;"@click="openClientLink('https://apps.apple.com/ca/app/swiftfin/id1604098728?platform=tv')">Swiftfin</label>
             </div>
           </div>
       </template>
