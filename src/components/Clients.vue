@@ -27,7 +27,10 @@ const Pop = ref(null);
         <h3 style="color: white;">Recommended Clients</h3>
       </template>
       <template #body>
-          <div class="label-container">
+        <div class="label-container">
+            <label class="active" @click="openClientLink('https://jellyfin.org/downloads')">Official Repository</label>
+          </div><br>
+        <div class="label-container">
             <RadioButton v-model="plan" inputId="android" name="plan" value="android" style="display: none;" />
             <label for="android" :class="{active:plan==='android'}" style="margin-right: 8px;">Android</label>
             <RadioButton v-model="plan" inputId="ios" name="plan" value="ios" style="display: none;" @change="cost=6"/>
@@ -36,8 +39,7 @@ const Pop = ref(null);
             <label for="tvos" :class="{active:plan==='tvos'}" style="margin-left: 8px;">tvOS</label>
             <RadioButton v-model="plan" inputId="desktop" name="plan" value="desktop" style="display: none;" @change="cost=55"/>
             <label for="desktop" :class="{active:plan==='desktop'}" style="margin-left: 8px;">Desktop</label>
-          </div>
-          <br>
+          </div><br>
           <div id="androidClients" v-if="plan==='android'">
             <div class="label-container">
               <RadioButton v-model="plan" inputId="android" name="plan" value="android" style="display: none;"/>
