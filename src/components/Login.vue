@@ -107,7 +107,7 @@ const login = async () => {
         <Form id="signUpForm" v-slot="{values}" :resolver="resolver" :initialValues="initialValues" @submit="onFormSubmit(values)" class="flex flex-col gap-4">
           <FloatLabel variant="on">
             <InputText v-model="email" type="text" name="email" style="width:100%;"required/>
-            <label style="background-color: transparent;padding: 0;color:#ffffff96" for="email">Email</label>
+            <label style="background-color: transparent;padding: 0;color:#ffffff96" for="email">Username</label>
           </FloatLabel>
           <FloatLabel variant="on">
             <Password v-model="password" :feedback="false" toggleMask fluid name="password"required/>
